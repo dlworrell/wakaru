@@ -7,5 +7,8 @@
     "metro": "0.87.0",
     "metro-babel-transformer": "0.87.0",
     "metro-runtime": "0.87.0"
+  },
+  "overrides": {
+    "image-size": "2.0.3"
   }
 }
